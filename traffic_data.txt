@@ -1,0 +1,54 @@
+From,To,Traffic_Level,Condition
+A,B,1,Normal
+A,C,2,Rain
+A,D,3,Rush Hour
+B,C,2,Moderate
+B,E,3,Heavy Traffic
+C,D,1,Normal
+C,F,10,Accident
+D,E,2,Normal
+D,G,3,Rush Hour
+E,F,1,Clear
+E,H,2,Moderate
+F,G,3,Heavy Traffic
+F,I,2,Rain
+G,H,1,Normal
+G,J,10,Road Block
+H,I,2,Moderate
+H,K,3,Rush Hour
+I,J,1,Normal
+I,L,2,Rain
+J,K,3,Heavy Traffic
+J,M,1,Clear
+K,L,2,Moderate
+K,N,10,Accident
+L,M,3,Rush Hour
+L,O,1,Normal
+M,N,2,Moderate
+M,P,3,Heavy Traffic
+N,O,1,Clear
+N,Q,2,Rain
+O,P,3,Rush Hour
+O,R,1,Normal
+P,Q,2,Moderate
+P,S,3,Heavy Traffic
+Q,R,1,Normal
+Q,T,10,Road Block
+R,S,2,Rain
+S,T,3,Rush Hour
+A,E,2,Moderate
+B,F,3,Heavy Traffic
+C,G,2,Rain
+D,H,1,Normal
+E,I,3,Rush Hour
+F,J,2,Moderate
+G,K,1,Normal
+H,L,3,Heavy Traffic
+I,M,2,Rain
+J,N,1,Clear
+K,O,3,Rush Hour
+L,P,2,Moderate
+M,Q,1,Normal
+N,R,3,Heavy Traffic
+O,S,2,Rain
+P,T,1,Clear
